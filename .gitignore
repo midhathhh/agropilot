@@ -1,0 +1,17 @@
+# OpenSCAD exports / caches
+*.stl
+*.3mf
+*.amf
+*.off
+*.csg
+*.dxf.bak
+*.scad.bak
+# temporary renders
+/tmp/
+*.tmp
+# OS / editor
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+__pycache__/
